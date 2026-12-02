@@ -33,6 +33,8 @@ namespace Scayle\Cloud\AdminApi\Models;
  * @property OrderItemVariant $variant
  * @property int $warehouseId
  * @property OrderItemGroup $itemGroup
+ * @property string $deliveryItemGroupId Delivery item group of the chosen delivery option. Present when the order carries one, omitted otherwise.
+ * This is not `itemGroup`, which names a bundle of items.
  * @property string $campaignKey Reference to the campaign applied to this order
  * @property OrderItemMerchant $merchant
  * @property array<mixed> $merchantAdditionalData Bundle product information
