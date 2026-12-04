@@ -17,12 +17,15 @@ namespace Scayle\Cloud\AdminApi\Models;
  * @property bool $enabled
  * @property string[] $allowList The list of promotion ids that can be applied together with this promotion
  * @property string[] $blockList The list of promotion ids that can not be applied together with this promotion
- * @property string $level The level on which promotion is applied
+ * @property string $level The level on which promotion is applied. Deprecated and has no effect. Stacking mode is decided by `itemStackingMode`.
+ * @property string $itemStackingMode How many promotions can apply to the same item. The Promotion Engine uses `multiple` when this field is omitted.
  */
 class PromotionSiblingPromotion extends ApiObject
 {
     /** @var array<string, bool|string> */
-    protected array $defaultValues = [];
+    protected array $defaultValues = [
+        'itemStackingMode' => 'multiple',
+    ];
 
     /** @var array<string, string> */
     protected array $classMap = [];

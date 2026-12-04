@@ -32,7 +32,8 @@
             "645e0c241a93369ff53f26e0",
             "646235bf496f8f56171c3762"
         ],
-        "level": "basket"
+        "level": "basket",
+        "itemStackingMode": "multiple"
     },
     "audiences": {
         "allowList": [

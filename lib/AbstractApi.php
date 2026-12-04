@@ -77,7 +77,7 @@ abstract class AbstractApi
     private function makeHeaders(array $headers, bool $withContentType)
     {
         $headers[self::AUTH_HEADER_NAME] = $this->getAccessToken();
-        $headers[self::SDK_VERSION] = 'dev-master-b718651a';
+        $headers[self::SDK_VERSION] = 'dev-master-3b82b961';
         $headers['Accept'] = 'application/json, */*';
 
         if ($withContentType) {
