@@ -19,7 +19,9 @@ namespace Scayle\Cloud\AdminApi\Models;
  * @property string $deliveryOptionId Identifier of the delivery option the customer chose. Omitted when the order has no delivery option recorded, including an order placed on the fallback option.
  * @property string $deliveredOn
  * @property int $deliveryCosts If the order has an external price, this field will not be included in the response payload.
+ * @property int $deliveryCostsWithoutDiscount Original delivery costs before free-shipping or other shipping discounts. If the order has an external price, this field will not be included in the response payload.
  * @property int $expressDeliveryCosts If the order has an external price, this field will not be included in the response payload.
+ * @property int $expressDeliveryCostsWithoutDiscount Original express delivery costs before free-shipping or other shipping discounts. If the order has an external price, this field will not be included in the response payload.
  */
 class OrderShipping extends ApiObject
 {
