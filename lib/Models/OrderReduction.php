@@ -20,6 +20,13 @@ namespace Scayle\Cloud\AdminApi\Models;
  * @property string $type Possible values: relative, absolute
  * @property string $code Promotion or voucher code (for promotion / voucher reductions)
  * @property string $displayName Display name (for promotion reduction)
+ * @property bool $isEffective Whether this reduction is eligible to be advertised under the strict LPL30D rule.
+ * When false, sale/campaign presentation should be suppressed for this reduction;
+ * the underlying price data is unchanged.
+ *
+ **Only returned for item-level reductions** (`items[].price.appliedReductions`, see `OrderItemPrice`),
+ * and may be omitted there when not available.
+ **Never returned for order-level reductions** (`cost.appliedReductions`, see `OrderCost`).
  */
 class OrderReduction extends ApiObject
 {

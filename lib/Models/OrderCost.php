@@ -16,6 +16,7 @@ namespace Scayle\Cloud\AdminApi\Models;
 /**
  * @property OrderFee[] $appliedFees
  * @property OrderReduction[] $appliedReductions If the order has an external price, this field will not be included in the response payload.
+ * Order-level reductions never include `isEffective`; it is only returned on item-level reductions (`OrderItemPrice.appliedReductions`).
  * @property OrderTax $tax
  * @property int $withTax The price is calculated including taxes and all applicable reductions such as discounts for sale and campaigns (should a campaign key be provdided on the request).
  * @property int $withoutTax This price excludes taxes, but also includes all applicable reductions.
