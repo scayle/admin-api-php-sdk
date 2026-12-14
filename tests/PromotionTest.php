@@ -15,6 +15,8 @@ namespace Scayle\Cloud\AdminApi;
 
 use Scayle\Cloud\AdminApi\Models\Promotion;
 use Scayle\Cloud\AdminApi\Models\PromotionAudience;
+use Scayle\Cloud\AdminApi\Models\PromotionBlockingPromotion;
+use Scayle\Cloud\AdminApi\Models\PromotionChangedPromotion;
 use Scayle\Cloud\AdminApi\Models\PromotionCollection;
 use Scayle\Cloud\AdminApi\Models\PromotionCondition;
 use Scayle\Cloud\AdminApi\Models\PromotionEffect;
@@ -38,6 +40,8 @@ final class PromotionTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'schedule', PromotionSchedule::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'siblingPromotions', PromotionSiblingPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'changedPromotions', PromotionChangedPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'blockingPromotions', PromotionBlockingPromotion::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'audiences', PromotionAudience::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'effect', PromotionEffect::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'conditions', PromotionCondition::class);
@@ -49,6 +53,8 @@ final class PromotionTest extends BaseApiTestCase
             self::assertInstanceOf(Promotion::class, $collectionEntity);
             $this->assertPropertyHasTheCorrectType($collectionEntity, 'schedule', PromotionSchedule::class);
             $this->assertPropertyHasTheCorrectType($collectionEntity, 'siblingPromotions', PromotionSiblingPromotion::class);
+            $this->assertPropertyHasTheCorrectType($collectionEntity, 'changedPromotions', PromotionChangedPromotion::class);
+            $this->assertPropertyHasTheCorrectType($collectionEntity, 'blockingPromotions', PromotionBlockingPromotion::class);
             $this->assertPropertyHasTheCorrectType($collectionEntity, 'audiences', PromotionAudience::class);
             $this->assertPropertyHasTheCorrectType($collectionEntity, 'effect', PromotionEffect::class);
             $this->assertPropertyHasTheCorrectType($collectionEntity, 'conditions', PromotionCondition::class);
@@ -73,6 +79,8 @@ final class PromotionTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'schedule', PromotionSchedule::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'siblingPromotions', PromotionSiblingPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'changedPromotions', PromotionChangedPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'blockingPromotions', PromotionBlockingPromotion::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'audiences', PromotionAudience::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'effect', PromotionEffect::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'conditions', PromotionCondition::class);
@@ -93,6 +101,8 @@ final class PromotionTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'schedule', PromotionSchedule::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'siblingPromotions', PromotionSiblingPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'changedPromotions', PromotionChangedPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'blockingPromotions', PromotionBlockingPromotion::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'audiences', PromotionAudience::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'effect', PromotionEffect::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'conditions', PromotionCondition::class);
@@ -126,6 +136,8 @@ final class PromotionTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'schedule', PromotionSchedule::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'siblingPromotions', PromotionSiblingPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'changedPromotions', PromotionChangedPromotion::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'blockingPromotions', PromotionBlockingPromotion::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'audiences', PromotionAudience::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'effect', PromotionEffect::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'conditions', PromotionCondition::class);
