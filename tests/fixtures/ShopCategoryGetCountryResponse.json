@@ -43,5 +43,31 @@
         "seoHeadline": "Discover our new arrivals",
         "seoDescription": "Handpicked selection of seasonal looks.",
         "canonicalUrl": "https:\/\/shop.example.com\/my-shop-category"
-    }
+    },
+    "seoFilterConditions": [
+        {
+            "filters": [
+                {
+                    "name": "color",
+                    "values": [
+                        "blue"
+                    ]
+                },
+                {
+                    "name": "size",
+                    "values": [
+                        "36"
+                    ]
+                }
+            ],
+            "seo": {
+                "metaTitle": "Blue T-shirts in size 36",
+                "metaDescription": "Blue T-shirts in size 36 for every day",
+                "allowSearchEngineIndexing": true,
+                "seoHeadline": "Blue T-shirts, size 36",
+                "seoDescription": "Our blue T-shirts in size 36 ...",
+                "canonicalUrl": "https:\/\/shop.example.com\/t-shirts?color=blue&size=36"
+            }
+        }
+    ]
 }

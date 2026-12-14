@@ -17,6 +17,7 @@ use Scayle\Cloud\AdminApi\Models\ShopCategory;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryCollection;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryCountry;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryCountryCustomerSegmentOverride;
+use Scayle\Cloud\AdminApi\Models\ShopCategoryCountrySeoFilterCondition;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryProductSet;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryProperty;
 use Scayle\Cloud\AdminApi\Models\ShopCategoryPropertyCollection;
@@ -318,6 +319,7 @@ final class ShopCategoryTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'properties', ShopCategoryProperty::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'customerSegmentOverrides', ShopCategoryCountryCustomerSegmentOverride::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'seoFilterConditions', ShopCategoryCountrySeoFilterCondition::class);
 
 
 
@@ -338,6 +340,7 @@ final class ShopCategoryTest extends BaseApiTestCase
 
         $this->assertPropertyHasTheCorrectType($responseEntity, 'properties', ShopCategoryProperty::class);
         $this->assertPropertyHasTheCorrectType($responseEntity, 'customerSegmentOverrides', ShopCategoryCountryCustomerSegmentOverride::class);
+        $this->assertPropertyHasTheCorrectType($responseEntity, 'seoFilterConditions', ShopCategoryCountrySeoFilterCondition::class);
 
 
 
